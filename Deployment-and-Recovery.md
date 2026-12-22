@@ -1,0 +1,5 @@
+# Deployment and Recovery
+
+Refer to [deployment and recovery](https://github.com/Silentbot-online/SilentBot-Ecosystem/blob/main/docs/DEPLOYMENT.md) and [release verification](https://github.com/Silentbot-online/SilentBot-Ecosystem/blob/main/docs/RELEASE-REPORT.md). The managed Worker source must not be uploaded to an arbitrary PHP document root.
+
+Before authorized deployment, verify exact source identity, actual hosting/runtime, environment configuration, backup restoration, identity-scoped API isolation, migration compatibility, rollback and live acceptance. Preserve all existing data and UI. Record release commits, checks and recovery instructions accurately. Do not treat a successful local or GitHub build as proof of production sign-in or deployment readiness. Never publish credentials, database copies, private backups or authorization records.
